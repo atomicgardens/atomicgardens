@@ -1,4 +1,4 @@
-## Hi there 👋
+![Alt text](https://x02.me/i/IC7e2o.png)
 
 <!--
 **atomicgardens/atomicgardens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
